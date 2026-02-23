@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Tetakisu Engineering</title>
+    <meta name="description"
+        content="Explore our global project portfolio. Over 560 successful projects in EPC, mechanical construction, and precision machining.">
+    <meta property="og:title" content="Projects | Tetakisu Engineering">
+    <meta property="og:image" content="media/images/hero_heritage.jpg">
+    <link rel="icon" type="image/png" href="media/images/logo_deeess.png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar scrolled" id="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">TETAKISU<span>ENGINEERING</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="leadership.html">Leadership</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="projects.html" class="active">Projects</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="investors.html">Investors</a></li>
+                <li><a href="careers.html">Careers</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div class="container">
+            <span>Our Track Record</span>
+            <h1>Project Portfolio</h1>
+        </div>
+    </header>
+
+    <section class="portfolio">
+        <div class="container">
+            <div class="section-header">
+                <span>560+ PROJECTS EXECUTED</span>
+                <h2>Global Project Portfolio</h2>
+            </div>
+            <p style="margin-bottom: 3rem; color: var(--text-muted); max-width: 800px;">Our track record spans two
+                decades of engineering excellence, delivering complex infrastructure across India, the United States,
+                Canada, Kuwait, and the Middle East.</p>
+
+            <div class="portfolio-filter">
+                <button class="filter-btn active" onclick="filterProjects('all')">All Projects</button>
+                <button class="filter-btn" onclick="filterProjects('epc')">EPC & BoP</button>
+                <button class="filter-btn" onclick="filterProjects('mhs')">Material Handling</button>
+                <button class="filter-btn" onclick="filterProjects('storage')">Warehousing</button>
+                <button class="filter-btn" onclick="filterProjects('machinery')">Machinery</button>
+            </div>
+
+            <div class="grid-3" id="project-grid">
+                <!-- EPC Category -->
+                <div class="project-item" data-category="epc">
+                    <div class="v-card glass">
+                        <img src="media/images/epc_bioreactor.jpg" alt="Bio Reactor Project"
+                            style="width: 100%; border-radius: 4px; margin-bottom: 1.5rem; height: 200px; object-fit: cover;">
+                        <h3>Bio Reactor & Industrial Fabrication</h3>
+                        <p style="color: var(--text-muted);">Turnkey execution of specialized bio-reactors and heavy
+                            industrial vessels for pharmaceutical and chemical sectors.</p>
+                    </div>
+                </div>
+                <div class="project-item" data-category="epc">
+                    <div class="v-card glass">
+                        <img src="media\website_images\PEB1.jpg" alt="PEB Construction"
+                            style="width: 100%; border-radius: 4px; margin-bottom: 1.5rem; height: 200px; object-fit: cover;">
+                        <h3>Pre-Engineered Building (PEB)</h3>
+                        <p style="color: var(--text-muted);">Design and construction of large-scale industrial sheds,
+                            warehouses, and structural canopy systems.</p>
+                    </div>
+                </div>
+                <div class="project-item" data-category="epc">
+                    <div class="v-card glass">
+                        <img src="media/images/epc_transformers.jpg" alt="Electrical Infrastructure"
+                            style="width: 100%; border-radius: 4px; margin-bottom: 1.5rem; height: 200px; object-fit: cover;">
+                        <h3>Power Infrastructure & BoP</h3>
+                        <p style="color: var(--text-muted);">Complete Balance of Plant services for thermal and
+                            renewable power projects, including substation works.</p>
+                    </div>
+                </div>
+
+                <!-- Warehousing Category -->
+                <div class="project-item" data-category="storage">
+                    <div class="v-card glass">
+                        <img src="media/images/ware_adjustable.jpg" alt="Adjustable Racking"
+                            style="width: 100%; border-radius: 4px; margin-bottom: 1.5rem; height: 200px; object-fit: cover;">
+                        <h3>Adjustable Pallet Racking</h3>
+                        <p style="color: var(--text-muted);">High-density storage solutions featuring teardrop upright
+                            profiles and heavy-duty step beams.</p>
+                    </div>
+                </div>
+                <div class="project-item" data-category="storage">
+                    <div class="v-card glass">
+                        <img src="media/images/ware_heavyduty.jpg" alt="Heavy Duty Racks"
+                            style="width: 100%; border-radius: 4px; margin-bottom: 1.5rem; height: 200px; object-fit: cover;">
+                        <h3>Industrial Storage Systems</h3>
+                        <p style="color: var(--text-muted);">Vertical storage integration using 12-roll forming lanes
+                            technology for maximum load endurance.</p>
+                    </div>
+                </div>
+
+                <!-- Material Handling Category -->
+                <div class="project-item" data-category="mhs">
+                    <div class="v-card glass">
+                        <img src="media/images/mh_esr.jpg" alt="Expendable Steel Racks"
+                            style="width: 100%; border-radius: 4px; margin-bottom: 1.5rem; height: 200px; object-fit: cover;">
+                        <h3>ESR & Specialized Racking</h3>
+                        <p style="color: var(--text-muted);">Expendable Steel Racks (ESR) and returnable packaging
+                            solutions for global e-commerce and logistics.</p>
+                    </div>
+                </div>
+                <div class="project-item" data-category="mhs">
+                    <div class="v-card glass">
+                        <img src="media/images/mh_stillage.jpg" alt="Industrial Stillage"
+                            style="width: 100%; border-radius: 4px; margin-bottom: 1.5rem; height: 200px; object-fit: cover;">
+                        <h3>Industrial Stillage & Pallets</h3>
+                        <p style="color: var(--text-muted);">Custom engineering of metal pallets, trolleys, and stillage
+                            containers for lean manufacturing flows.</p>
+                    </div>
+                </div>
+
+                <!-- Machinery Category -->
+                <div class="project-item" data-category="machinery">
+                    <div class="v-card glass">
+                            <img src="media/images/mach.jpeg" alt="Machinery 1" style="width: 100%; border-radius: 4px; height: 180px; object-fit: cover;">
+                            <img src="media/images/mach1.jpeg" alt="Machinery 2" style="width: 100%; border-radius: 4px; height: 180px; object-fit: cover;">
+
+                            <h3 style="margin-bottom: 1.5rem;">Machinery</h3>
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1.5rem;">
+                        </div>
+                        <p style="color: var(--text-muted);">Advanced manufacturing equipment and precision machinery engineering showcasing our industrial capabilities. From CNC machining centers to specialized fabrication tools, we deliver cutting-edge solutions for precision-driven projects.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        function filterProjects(category) {
+            const items = document.querySelectorAll('.project-item');
+            const btns = document.querySelectorAll('.filter-btn');
+
+            btns.forEach(btn => {
+                if (btn.innerText.toLowerCase().includes(category)) btn.classList.add('active');
+                else if (category === 'all' && btn.innerText.toLowerCase().includes('all')) btn.classList.add('active');
+                else btn.classList.remove('active');
+            });
+
+            items.forEach(item => {
+                if (category === 'all' || item.getAttribute('data-category') === category) {
+                    item.classList.remove('hidden');
+                } else {
+                    item.classList.add('hidden');
+                }
+            });
+        }
+    </script>
+
+
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="logo">TETAKISU<span>ENGINEERING</span></a>
+                    <p style="margin-top: 1.5rem; color: var(--text-muted);">Driving India's infrastructure mega-cycle
+                        through precision, performance, and progress.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="leadership.html">Leadership</a></li>
+                        <li><a href="careers.html">Careers</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="events.html">Events & Legacy</a></li>
+                        <li><a href="investors.html">Investors</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Verticals</h4>
+                    <ul>
+                        <li><a href="services.html#manufacturing">Manufacturing</a></li>
+                        <li><a href="services.html#epc">EPC Services</a></li>
+                        <li><a href="services.html#exports">Global Exports</a></li>
+                        <li><a href="services.html#resource-center">Resource Center</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col" id="contact">
+                    <h4>Contact Us</h4>
+                    <p style="color: var(--text-muted); margin-bottom: 0.5rem;"><strong>Registered Office:</strong></p>
+                    <p style="color: var(--text-muted); margin-bottom: 0.5rem;">TETAKISU ENGINEERING PRIVATE LIMITED<br>No: 200/C, Asiad Colony Association Office<br>1st Floor Anna Nagar West<br>Chennai - 600101<br>GSTIN/UIN: 33AA0CT2649E1ZE<br>State Name: Tamil Nadu, Code: 33</p>
+                    <p style="color: var(--text-muted); margin-bottom: 1rem;">Email: <a href="mailto:corporate@tetakisu.com" style="color: var(--primary-light); text-decoration: none;">corporate@tetakisu.com</a></p>
+                    <p style="color: var(--text-muted); margin-bottom: 0.5rem;">Phone: <a href="tel:+917530016760" style="color: var(--primary-light); text-decoration: none;">+91 7530016760</a></p>
+                    <p style="color: var(--text-muted); margin-bottom: 0.5rem;"><a href="tel:+917530016752" style="color: var(--primary-light); text-decoration: none;">+91 7530016752</a></p>
+                    <p style="color: var(--text-muted);"><a href="tel:+917530016751" style="color: var(--primary-light); text-decoration: none;">+91 7530016751</a></p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Tetakisu Engineering Private Limited. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

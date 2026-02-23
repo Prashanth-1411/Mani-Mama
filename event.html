@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Event Viewer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="subpage">
+    <nav class="navbar scrolled" id="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">TETAKISU<span>ENGINEERING</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="events.html">Events</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div class="container">
+            <span>Event Gallery</span>
+            <h1 id="event-title">Event</h1>
+        </div>
+    </header>
+
+    <main class="container" style="padding: 3rem 2rem 6rem;">
+        <p id="event-desc" style="color: var(--text-muted); max-width: 900px; margin: 0 auto 1.5rem; text-align:center"></p>
+        <div class="gallery-grid" id="event-gallery"></div>
+        <div style="text-align:center; margin-top:2rem;"><a href="events.html" class="btn" style="padding:0.6rem 1rem; background:transparent; border:1px solid var(--glass-border); color:var(--text-white); text-decoration:none; border-radius:8px;">Back to Events</a></div>
+    </main>
+
+    <script>
+    // Simple client-side event viewer using query param
+    (function(){
+        const expoEventsData = {
+            'defence-expo-2018': {
+                title: 'Defence Expo 2018 - Chennai',
+                description: 'Showcasing defense-grade structural engineering, aerospace infrastructure, and specialized tactical shelters to the global defense community. Attended by prime ministers and international delegates.',
+                images: [
+                    'media/images/heritage/20180414_141211.jpg',
+                    'media/images/heritage/20180414_144418.jpg',
+                    'media/images/heritage/20180414_145304.jpg',
+                    'media/images/heritage/IMG_20180414_134221.jpg'
+                ]
+            },
+            'middle-east-dubai-2018': {
+                title: 'Middle East Exhibition Dubai 2018',
+                description: 'Demonstrating EPC capabilities and solar BoP solutions for the expanding GCC energy market at the Middle East Electricity event.',
+                images: [
+                    'media/images/heritage/Picture21.png',
+                    'media/images/heritage/Picture22.png',
+                    'media/images/heritage/Picture23.png',
+                    'media/images/heritage/Middle-East-Electricity-event-informa-dubai-2018.jpg'
+                ]
+            },
+            'india-warehousing-delhi-2018': {
+                title: 'India Warehousing Show - Delhi 2018',
+                description: 'Launching the next generation of high-density racking and intelligent storage solutions for the Northern Indian logistics corridor.',
+                images: [
+                    'media/images/heritage/Picture35.png',
+                    'media/images/heritage/Picture36.png',
+                    'media/images/heritage/Picture37.png',
+                    'media/images/heritage/Picture38.png',
+                    'media/images/heritage/iws-logo-2018.png'
+                ]
+            },
+            'global-engineering-mumbai-2018': {
+                title: 'Global Engineering Services Exhibition - Mumbai 2018',
+                description: 'Presenting advanced engineering services and project management solutions to international manufacturing partners.',
+                images: [
+                    'media/images/heritage/ges-0_0.jpg'
+                ]
+            },
+            'india-warehousing-delhi-2017': {
+                title: 'India Warehousing Show - Delhi 2017',
+                description: 'Pioneering modern warehouse structure concepts and industrial shelving systems for rapidly growing e-commerce backends.',
+                images: [
+                    'media/images/heritage/Picture31.png',
+                    'media/images/heritage/Picture32.png',
+                    'media/images/heritage/Picture33.png',
+                    'media/images/heritage/Picture34.png',
+                    'media/images/heritage/India-Warehousing-Show.png'
+                ]
+            },
+            'global-engineering-mumbai-2017': {
+                title: 'Global Engineering Services Exhibition - Mumbai 2017',
+                description: 'Consolidating the group\'s position as a leader in industrial packaging and specialized material handling systems.',
+                images: [
+                    'media/images/heritage/Picture24.jpg',
+                    'media/images/heritage/Picture25.png',
+                    'media/images/heritage/Picture26.png',
+                    'media/images/heritage/ges-0_0.jpg'
+                ]
+            }
+        };
+
+        function getParam(name){
+            const url = new URL(window.location.href);
+            return url.searchParams.get(name);
+        }
+
+        const id = getParam('id');
+        const data = expoEventsData[id] || null;
+        const titleEl = document.getElementById('event-title');
+        const descEl = document.getElementById('event-desc');
+        const galleryEl = document.getElementById('event-gallery');
+
+        if (!data) {
+            titleEl.textContent = 'Event Not Found';
+            descEl.textContent = 'The requested event could not be found.';
+            return;
+        }
+
+        titleEl.textContent = data.title;
+        descEl.textContent = data.description;
+
+        data.images.forEach(src => {
+            const img = document.createElement('img');
+            img.src = src;
+            img.className = 'gallery-img';
+            img.style.cursor = 'zoom-in';
+            img.addEventListener('click', ()=>{
+                window.open(src, '_blank');
+            });
+            galleryEl.appendChild(img);
+        });
+    })();
+    </script>
+</body>
+</html>
